@@ -10,5 +10,5 @@ def fibonacci_sum(n):
 
 
 # Main program
-n = int(input("Enter the value of n: "))
+n = 5
 print("Sum of first", n, "Fibonacci numbers:", fibonacci_sum(n))
